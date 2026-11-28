@@ -1,6 +1,6 @@
 # @ratmath/structures 0.5.0: full documentation
 
-> Abstract algebra for RatMath: finite groups, exact polynomials in several variables, Gröbner bases, ideals, quotient rings, polynomial systems solved exactly, the integers mod n and quadratic integer rings, presentations, abelian groups and modules over Q[x]. From https://ratmath.com/structures/, commit de6732b. Each page ends with a runnable example; in it, PRINT(...) prints.
+> Abstract algebra for RatMath: finite groups, exact polynomials in several variables, Gröbner bases, ideals, quotient rings, polynomial systems solved exactly, the integers mod n and quadratic integer rings, presentations, abelian groups and modules over Q[x]. From https://ratmath.com/structures/, commit 0eabfd2. Each page ends with a runnable example; in it, PRINT(...) prints.
 
 
 ---
