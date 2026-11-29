@@ -2,10 +2,10 @@
 // theme switch, result rendering and expression demos (any element with
 // data-expr becomes one).
 
-import * as A from "./structures.js?v=db6a9c11c9";
-import { makeLang } from "./lang.js?v=db6a9c11c9";
-import { mountRunboxes } from "./runbox.js?v=db6a9c11c9";
-import { makeGroups, splitList } from "./groups.js?v=db6a9c11c9";
+import * as A from "./structures.js?v=53de35100a";
+import { makeLang } from "./lang.js?v=53de35100a";
+import { mountRunboxes } from "./runbox.js?v=53de35100a";
+import { makeGroups, splitList } from "./groups.js?v=53de35100a";
 
 const { run } = makeLang(A);
 const groups = makeGroups(A);
