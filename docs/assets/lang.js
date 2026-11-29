@@ -8,7 +8,7 @@
 // Variables are single letters; a ring is made from whichever letters occur.
 // makeLang(A) takes the library (so the build can check every example).
 
-import { makeGroups } from "./groups.js?v=5d60f74f80";
+import { makeGroups } from "./groups.js?v=53de35100a";
 
 export function makeLang(A) {
   const groups = makeGroups(A);
